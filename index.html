@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EthaNim-Store | Premium Laptops Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    </head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>EthaNim-Store</h1>
+                        <p>Premium Laptops & Accessories....Innovation at your fingertips!</p>
+                </div>
+            </div>
+            
+            <!-- Hamburger Menu -->
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav" id="main-nav">
+                <div class="nav-links">
+                    <a href="#new-laptops" class="active">
+                        <i class="fas fa-laptop"></i>
+                        <span>NEW LAPTOPS</span>
+                    </a>
+                    <a href="#pre-owned-laptops">
+                        <i class="fas fa-laptop"></i>
+                        <span>PRE-OWNED LAPTOPS</span>
+                    </a>
+                    <a href="#phones">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>PHONES</span>
+                    </a>
+                    <a href="#reviews">
+                        <i class="fas fa-star"></i>
+                        <span>REVIEWS</span>
+                    </a>
+                   
+                    <a href="#about-us">
+                        <i class="fas fa-info-circle"></i>
+                        <span>ABOUT US</span>
+                    </a>
+                </div>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                
+                <button class="order-btn" id="order-now-btn">ORDER NOW</button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Floating WhatsApp Order Button -->
+    <div class="floating-order-btn" id="floating-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        <span>Order via WhatsApp</span>
+    </div>
+    
+    <!-- Category Navigation Bar -->
+    <div class="category-nav">
+        <div class="container category-container">
+            <a href="#hp" class="category-item active">
+                <i class="fas fa-laptop"></i>
+                <span>HP</span>
+            </a>
+            <a href="#lenovo" class="category-item">
+                <i class="fas fa-laptop"></i>
+                <span>LENOVO</span>
+            </a>
+            <a href="#proline" class="category-item">
+                <i class="fas fa-laptop"></i>
+                <span>PROLINE</span>
+            </a>
+            <a href="#dell" class="category-item">
+                <i class="fas fa-laptop"></i>
+                <span>DELL</span>
+            </a>
+            <a href="#asus" class="category-item">
+                <i class="fas fa-laptop"></i>
+                <span>ASUS</span>
+            </a>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>PREMIUM <span>LAPTOPS</span> & ACCESSORIES</h2>
+            <p>Discover the latest in computing technology with our wide range of high-performance laptops from top brands. Perfect for work, gaming, and everyday use. Get the best deals on premium laptops today!</p>
+            <a href="#hp" class="cta-button" id="hero-order-btn">SHOP NOW</a>
+        </div>
+    </section>
+    
+    <!-- New Laptops Section -->
+    <section id="new-laptops" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>NEW LAPTOPS</h2>
+            </div>
+            <p>Browse the latest premium laptops available now, including top brands and the newest arrivals.</p>
+        </div>
+
+        <div class="products-grid">
+                
+            <!-- ===== DISCOUNT TEMPLATE ===== -->
+            <!-- TO ADD A DISCOUNT TO ANY PRODUCT: -->
+            <!-- 1. Add this to product-img: <div class="product-discount" data-discount="20">-20%</div> -->
+            <!-- 2. Replace price span with: <span class="price" data-original-price="25000" data-discount="20" data-price="20000">R20,000.00</span> -->
+            <!-- 3. Add old price: <span class="old-price">R25,000.00</span> -->
+            <!-- (Original price in cents, discount as %, sale price auto-calculates) -->
+            <!-- ===== EXAMPLE BELOW ===== -->
+
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                        <div class="product-discount" data-discount="50">-50%</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <div class="price-group">
+                                <span class="price" data-original-price="50000" data-discount="50" data-price="25000">R25,000.00</span>
+                                <span class="old-price">R50,000.00</span>
+                            </div>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Pre-Owned Laptops Section -->
+    <section id="pre-owned-laptops" class="products-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2>PRE-OWNED LAPTOPS</h2>
+            </div>
+            <p>Explore certified pre-owned laptops with good condition, value pricing, and reliable performance.</p>
+        </div>
+
+        <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                        <div class="product-discount" data-discount="25">-25%</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+
+                        <div class="product-price">
+                            <span class="price" data-original-price="5000" data-discount="20" data-price="20000">R25,000.00</span><br>
+                            <span class="old-price">R5,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Phones Section -->
+    <section id="phones" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>PHONES</h2>
+            </div>
+            <p>Shop smartphones, accessories, and mobile deals. Contact us to see the latest phone stock.</p>
+        </div>
+
+        <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="25000">R25,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+
+    <!-- HP Laptops Section -->
+    <section id="hp" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>HP LAPTOPS</h2>
+            </div>
+            
+            <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="25000">R25,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-category="kota-chips" data-name="Chicken Kota">
+                    <div class="product-img">
+                        <i class=><img src="https://res.cloudinary.com/duiqp2abl/image/upload/v1769529584/framo3_tnugdl.jpg" height="300px" width="370px"></i>
+                        <div class="product-badge">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Chicken Kota</h3>
+                        <p>Tender chicken strips, crispy chips, fresh veggies, and mayo dressing.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="55">R55.00</span>
+                            <button class="add-to-cart" data-product="Chicken Kota" data-price="55">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-category="hp" data-name="HP Spectre x360">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">POPULAR</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Spectre x360</h3>
+                        <p>2-in-1 convertible laptop with Intel Core i7, 16GB RAM, 1TB SSD, touchscreen display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="45000">R45,000.00</span>
+                            <button class="add-to-cart" data-product="HP Spectre x360" data-price="45000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-category="kota-chips" data-name="Spicy Chips">
+                    <div class="product-img">
+                        <i class=><img src="https://res.cloudinary.com/duiqp2abl/image/upload/v1769529584/framo3_tnugdl.jpg" height="300px" width="370px"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Spicy Chips</h3>
+                        <p>Our famous crispy chips with peri-peri seasoning and special spicy dip.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="35">R35.00</span>
+                            <button class="add-to-cart" data-product="Spicy Chips" data-price="35">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+    </section>
+    
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+                <button class="close-cart" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be inserted here dynamically -->
+                <div class="empty-cart-message" style="text-align: center; padding: 40px 20px; color: #777;">
+                    <i class="fas fa-shopping-cart" style="font-size: 3rem; margin-bottom: 15px; opacity: 0.5;"></i>
+                    <h3>Your cart is empty</h3>
+                    <p>Add some amazing laptops to your cart!</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">R0.00</span>
+                </div>
+                <div class="cart-actions">
+                    <button class="cart-btn clear-cart-btn" id="clear-cart">
+                        <i class="fas fa-trash-alt"></i> Clear Cart
+                    </button>
+                    <button class="cart-btn checkout-btn" id="checkout-btn">
+                        <i class="fas fa-check-circle"></i> Checkout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Order Form Modal -->
+    <div class="order-modal" id="order-modal">
+        <div class="order-content">
+            <div class="order-header">
+                <h3><i class="fas fa-shopping-bag"></i> Complete Your Order</h3>
+            </div>
+            <form class="order-form" id="order-form">
+                <div class="form-group">
+                    <label for="customer-name"><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" id="customer-name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-phone"><i class="fas fa-phone"></i> Phone Number</label>
+                    <input type="tel" id="customer-phone" required placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-email"><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="customer-email" required placeholder="Enter your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="customer-address"><i class="fas fa-map-marker-alt"></i> Delivery Address</label>
+                    <textarea id="customer-address" rows="3" required placeholder="Enter your full delivery address"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="delivery-time"><i class="fas fa-clock"></i> Preferred Delivery Time</label>
+                    <select id="delivery-time">
+                        <option value="asap">As Soon As Possible (we charge you R50 for this option)</option>
+                        <option value="2days">Within 2 days</option>
+                        <option value="3days">Within 3 days</option>
+                        <option value="4days">Within 4 days</option>
+                    </select>
+                </div>
+                
+                <div class="order-summary">
+                    <h4><i class="fas fa-receipt"></i> Order Summary</h4>
+                    <div class="order-items-list" id="order-items-list">
+                        <!-- Order items will be inserted here -->
+                    </div>
+                    <div class="order-total" id="order-summary-total">Total: R0.00</div>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-paper-plane"></i> Choose Order Method</label>
+                    <div class="order-methods">
+                        <div class="order-method whatsapp-method active" data-method="whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <p>Order via WhatsApp</p>
+                            <small>Fast & Direct</small>
+                        </div>
+                        <div class="order-method email-method" data-method="email">
+                            <i class="fas fa-envelope"></i>
+                            <p>Order via Email</p>
+                            <small>Detailed receipt</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-order-btn">
+                    <i class="fas fa-paper-plane"></i> Place Order
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Success Message -->
+    <div class="success-message" id="success-message">
+        <i class="fas fa-check-circle" style="font-size: 2rem;"></i>
+        <div>
+            <h4 style="margin-bottom: 5px;">Order Placed Successfully!</h4>
+            <p id="success-message-text">Your order has been sent via WhatsApp.</p>
+        </div>
+    </div>
+    
+    <!-- Lenovo Section -->
+    <section id="lenovo" class="products-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2>LENOVO LAPTOPS</h2>
+            </div>
+            
+            <div class="products-grid">
+
+                 <!-- Products -->
+               
+                <div class="product-card" data-category="lenovo" data-name="Lenovo ThinkPad X1">
+                    <div class="product-img">
+                        <i class=><img src="https://tech.co.za/wp-content/uploads/2025/04/IdeaPad-1-15AMN7-Cloud-Greya.jpg" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lenovo ThinkPad X1</h3>
+                        <p>Business-class laptop with Intel Core i7, 16GB RAM, 512GB SSD, legendary reliability.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="40000">R40,000.00</span>
+                            <button class="add-to-cart" data-product="Lenovo ThinkPad X1" data-price="40000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-category="lenovo" data-name="Lenovo Yoga 9i">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lenovo Yoga 9i</h3>
+                        <p>2-in-1 convertible with OLED display, Intel Core i7, 16GB RAM, 1TB SSD.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="50000">R50,000.00</span>
+                            <button class="add-to-cart" data-product="Lenovo Yoga 9i" data-price="50000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-category="lenovo" data-name="Lenovo Legion 5">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=400&h=300&fit=crop" width="370" height="300"></i>
+                        <div class="product-badge">POPULAR</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lenovo Legion 5</h3>
+                        <p>Gaming laptop with AMD Ryzen 7, RTX 3060, 16GB RAM, 512GB SSD.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="55000">R55,000.00</span>
+                            <button class="add-to-cart" data-product="Lenovo Legion 5" data-price="55000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-category="kota-chips" data-name="Spicy Chips">
+                    <div class="product-img">
+                        <i class=><img src="https://res.cloudinary.com/duiqp2abl/image/upload/v1769529584/framo3_tnugdl.jpg" height="300px" width="370px"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Spicy Chips</h3>
+                        <p>Our famous crispy chips with peri-peri seasoning and special spicy dip.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="35">R35.00</span>
+                            <button class="add-to-cart" data-product="Spicy Chips" data-price="35">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proline Section -->
+    <section id="proline" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>PROLINE LAPTOPS</h2>
+            </div>
+            <p>Check out our Proline laptop selection with strong performance and reliable design.</p>
+
+            <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="25000">R25,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Dell Section -->
+    <section id="dell" class="products-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-title">
+                <h2>DELL LAPTOPS</h2>
+            </div>
+            <p>Discover Dell laptops built for work, study, and gaming with dependable features and support.</p>
+
+            <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="25000">R25,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- ASUS Section -->
+    <section id="asus" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ASUS LAPTOPS</h2>
+            </div>
+            <p>Explore ASUS models designed for performance, portability, and exceptional visuals.</p>
+
+            <div class="products-grid">
+                
+               <div class="product-card" data-category="hp" data-name="HP Pavilion 15">
+                    <div class="product-img">
+                        <i class=><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop" height="300px" width="370px"></i>
+                        <div class="product-badge">BESTSELLER</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Pavilion 15</h3>
+                        <p>Powerful performance with Intel Core i5, 8GB RAM, 512GB SSD, and stunning display.</p>
+                        <div class="product-quantity">
+                            <button class="qty-decrease">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-increase">+</button>
+                        </div>
+                        <div class="product-price">
+                            <span class="price" data-price="25000">R25,000.00</span>
+                            <button class="add-to-cart" data-product="HP Pavilion 15" data-price="25000">
+                                <i class="fas fa-cart-plus"></i>
+                                ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+   
+               
+               
+    <!-- Customer Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>CUSTOMER LOVE <span style="color: var(--primary-blue);">EthaNim-Store</span></h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The laptops are the best i love the service and the honest in this shop they make sure they deliver in time. Best in town!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TN</div>
+                        <div>
+                            <h4>Thandi N.</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"WhatsApp ordering is so convenient! My order arrived hot and fresh within 2 days. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div>
+                            <h4>Jabu M.</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The website looks easy to operate and user friendly. Great Company great App!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SB</div>
+                        <div>
+                            <h4>Siya B.</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Product Reviews & Comments Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>PRODUCT <span style="color: var(--accent-teal);">REVIEWS</span></h2>
+                <p>Share your experience with our products and read what other customers think!</p>
+            </div>
+            
+            <div class="reviews-container">
+                <!-- Reviews List -->
+                <div class="reviews-list" id="reviews-list">
+                    <div class="no-reviews" id="no-reviews">
+                        <i class="fas fa-star"></i>
+                        <p>Be the first to review a product!</p>
+                    </div>
+                </div>
+                
+                <!-- Review Form -->
+                <div class="review-form-container">
+                    <h3><i class="fas fa-pen"></i> Write a Review</h3>
+                    <form id="review-form" class="review-form">
+                        <div class="form-group">
+                            <label for="review-product">Product Name *</label>
+                            <input type="text" id="review-product" required placeholder="Which product are you reviewing?">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-name">Your Name *</label>
+                            <input type="text" id="review-name" required placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-rating">Rating *</label>
+                            <div class="star-rating-input" id="star-rating-input">
+                                <i class="fas fa-star" data-rating="1"></i>
+                                <i class="fas fa-star" data-rating="2"></i>
+                                <i class="fas fa-star" data-rating="3"></i>
+                                <i class="fas fa-star" data-rating="4"></i>
+                                <i class="fas fa-star" data-rating="5"></i>
+                            </div>
+                            <input type="hidden" id="review-rating" value="0">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-comment">Your Review *</label>
+                            <textarea id="review-comment" required placeholder="Share your experience with this product..." rows="5"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-review-btn">
+                            <i class="fas fa-paper-plane"></i> Submit Review
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- About Us Section -->
+    <section id="about-us">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>ABOUT <span style="color: var(--primary-blue);">EthaNim-Store</span></h2>
+                    <p>Welcome to EthaNim-Store, your ultimate destination for premium laptops and cutting-edge technology! With years of experience serving the community of Mbhekwana, we pride ourselves on delivering the latest innovations, quality products, and exceptional customer service.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Latest Technology</h3>
+                            <p>Featuring the newest laptops and accessories</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Expert Support</h3>
+                            <p>Quick and reliable WhatsApp ordering system</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Expert Chefs</h3>
+                            <p>Prepared by skilled and experienced chefs</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Best Prices</h3>
+                            <p>Quality food at affordable prices</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-restaurant"></i>
+                        <h3>Your Local Laptops Hub</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Special Offers Banner -->
+    <section class="offers-banner" style="background: linear-gradient(135deg, #007BFF 0%, #0056B3 100%); padding: 60px 0; text-align: center; color: white; margin-bottom: 0;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">🎉 SPECIAL LAPTOP OFFER! 🎉</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 30px;">Buy any 2 laptops and get 10% OFF + Free Accessories!</p>
+            <p style="font-size: 1rem; opacity: 0.9;">Limited time offer • Free delivery • Contact us for details</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>EthaNim-Store</h3>
+                    <p>Your trusted source for premium laptops and accessories. We offer the latest technology with exceptional service and competitive prices. Innovation at your fingertips!</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>ORDER METHODS</h3>
+                    <a href="tel:0609050450"><i class="fas fa-phone"></i> Call: 060 905 0450</a>
+                    <a href="https://wa.me/27609050450"><i class="fab fa-whatsapp"></i> WhatsApp Order</a>
+                    <a href="mailto:morganfrans6@gmail.com"><i class="fas fa-envelope"></i> Email Order</a>
+                    <a href="#"><i class="fas fa-store"></i> Visit Our Store</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>CONTACT INFO</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 40056 Vhelemu street, Mbhekwana</p>
+                        <p><i class="fas fa-phone"></i> 060 905 0450</p>
+                        <p><i class="fas fa-envelope"></i> info@ethanim-store.co.za</p>
+                        <p><i class="fas fa-clock"></i> Mon-Friday: 9am - 10pm</p>
+                        <p><i class="fas fa-clock"></i> Sat-Sun: 10am - 11pm</p>
+
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>NEWSLETTER</h3>
+                    <p>Subscribe to get special offers and updates</p>
+                    <div class="newsletter">
+                        <input type="email" id="newsletter-email" placeholder="Your email address">
+                        <button class="order-btn" style="width: 100%;">SUBSCRIBE</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Framor Kotas. All rights reserved. | This is a fully functional website demo with order system</p>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

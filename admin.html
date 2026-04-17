@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EthaNim-Store Admin | Manage Reviews</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Admin Review Management</h1>
+                    <p>View and delete customer reviews from one place.</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a class="order-btn" href="index.html">Back to Store</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="reviews-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ADMIN <span>REVIEWS</span></h2>
+                <p>All posted comments appear here. Delete any review you want to remove from the public page.</p>
+            </div>
+
+            <div class="reviews-container">
+                <div class="reviews-list" id="admin-reviews-list">
+                    <div class="no-reviews" id="admin-no-reviews">
+                        <i class="fas fa-star"></i>
+                        <p>No reviews have been posted yet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="admin.js"></script>
+</body>
+</html>
